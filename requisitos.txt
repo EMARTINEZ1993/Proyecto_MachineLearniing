@@ -1,0 +1,20 @@
+# Just Dance - Proyecto Machine Learning
+# Dependencias principales para el juego de baile con detección de poses
+
+# Procesamiento de video y visión por computadora
+opencv-python>=4.8.0
+mediapipe>=0.10.0
+numpy>=1.24.0
+
+# Motor de juego y renderizado
+pygame>=2.5.0
+
+# Procesamiento de audio (opcional)
+scipy>=1.10.0
+
+# Utilidades adicionales
+Pillow>=9.5.0
+
+# Para desarrollo (opcional)
+# matplotlib>=3.7.0  # Para visualización de datos
+# jupyter>=1.0.0     # Para notebooks de desarrollo
